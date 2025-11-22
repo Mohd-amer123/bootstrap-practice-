@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  padding: 50px;
+  justify-content: center;
+}
+
+.box1 {
+  width: 120px;
+  border: 2px solid red;
+  border-radius: 15px;
+  height: 60px;
+  text-align: center;
+  background-color: yellow;
+  animation-name: movingtheobject;
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+  animation-delay: 0.1s;
+  animation-direction: reverse;
+}
+
+@keyframes movingtheobject {
+  0% {
+    transform: translatex(100%);
+  }
+  20% {
+    transform: rotatey(180deg);
+  }
+  30% {
+    transform: skew(50deg);
+  }
+  100% {
+    transform: scale(2);
+  }
+}
+.boxbutton {
+  width: 150px;
+  height: 80px;
+}/*# sourceMappingURL=style.css.map */
